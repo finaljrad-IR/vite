@@ -40,3 +40,4 @@ onlyBuiltDependencies:
   - "simple-git-hooks"
   - "unrs-resolver"
   - "workerd"
+trustLockfile: true
